@@ -1,23 +1,27 @@
-# 새 RF/Antenna/EMC 공고 — 2026-11-28 19:26
+# 새 RF/Antenna/EMC 공고 — 2026-11-29 19:52
 
-총 **5건**
+총 **9건**
 
-## Boston (2)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-11-28 | [Computational Biologist, Senior](https://www.adzuna.com/land/ad/5981685376?se=phkQ-1_r8RG9S4jfcVf4Cw&utm_medium=api&utm_source=d677d981&v=EECC3C69241A0597DE7C4B20BF6E18CD8FBB6EE5) | Booz Allen Hamilton | Boston, Suffolk County, Massachusetts | Adzuna |  |
-| 2026-11-27 | [Senior Computational Biologist](https://www.adzuna.com/land/ad/5981138790?se=phkQ-1_r8RG9S4jfcVf4Cw&utm_medium=api&utm_source=d677d981&v=0C85939021E09DF8F27B3E4259828CB6771C0101) | Booz Allen Hamilton | South Boston, Suffolk County, Massachusetts | Adzuna |  |
-
-## SF Bay Area (2)
+## Boston (5)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-11-28 | [Protein Engineering Yeast Display, Fall 2027 Co-op](https://www.adzuna.com/details/5981657487?utm_medium=api&utm_source=d677d981) | Bristol Myers Squibb | Brisbane, San Mateo County, California | Adzuna |  |
-| 2026-11-20 | [Senior ML Engineer, Small Molecule Drug Discovery, AI for Drug Discovery](https://www.adzuna.com/details/5972862400?utm_medium=api&utm_source=d677d981) | Genentech | South San Francisco, San Mateo County, California | Adzuna |  |
+| 2026-11-25 | [AI-Enhanced Computational Chemistry Engineer](https://jobs.fox8.com/jobs/ai-enhanced-computational-chemistry-engineer-boston-massachusetts/3089960295-2/) | DataAnnotation | Boston, MA | JSearch/FOX8 Jobs |  |
+| 2026-11-25 | [Computational Chemist - AI Trainer](https://www.talent.com/view?id=647686232135697780) | DataAnnotation | Somerville, MA  (+1 other) | JSearch/Talent.com |  |
+| 2026-11-25 | [Senior Computational Chemist: Oncology Targeted Discovery](https://www.jobleads.com/us/job/senior-computational-chemist-oncology-targeted-discovery--cambridge--e4c224628e01b8709b52246280a122133) | AstraZeneca | Cambridge, MA | JSearch/JobLeads |  |
+| 2026-11-25 | [Senior Computational Chemist: Electrochemical Route Designer](https://www.jobleads.com/us/job/senior-computational-chemist-electrochemical-route-designer--somerville--ea0823c453abb73688ba5fa2e84e6fff6) | Adiabatic Materials | Somerville, MA | JSearch/JobLeads |  |
+| 2026-11-23 | [Director of Computational Chemistry & Molecular Design](https://www.jobleads.com/us/job/director-of-computational-chemistry-molecular-design--cambridge--ef870791fd6f06d995126bfe6ee1042b1) | Flagship Pioneering, Inc. | Cambridge, MA | JSearch/JobLeads |  |
 
-## San Diego (1)
+## Remote (2)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-11-27 | [Director, Bioinformatics – DRAGEN Array](https://www.adzuna.com/details/5980437256?utm_medium=api&utm_source=d677d981) | Illumina | San Diego, San Diego County, California | Adzuna |  |
+| 2026-11-26 | [Remote Computational Chemist / AI Trainer Accurate Reasoning](https://www.learn4good.com/jobs/online_remote/info_technology/5670424345/e/) | DataAnnotation | Anywhere | JSearch/Learn4Good |  |
+| 2026-11-24 | [Cheminformatics Data Scientist - AI Trainer](https://www.monster.com/job-openings/cheminformatics-data-scientist-ai-trainer-san-diego-ca--57390d29-d9a5-45f7-be38-4751db94e8a6) | DataAnnotation | Anywhere | JSearch/Monster |  |
+
+## San Diego (2)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-11-24 | [Principal Scientist – Computational Sciences – Bristol Myers Squibb, San Diego (CA), USA](https://jobsbiohelplearning.com/jobs/principal-scientist-computational-sciences-bms-san-diego/) | Bristol Myers Squibb | San Diego, CA | JSearch/Jobs Bio Help Learning |  |
+| 2026-11-24 | [Computational Chemist - AI Trainer](https://www.talent.com/view?id=647574765048108645) | DataAnnotation | Oceanside, CA | JSearch/Talent.com |  |
