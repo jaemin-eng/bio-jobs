@@ -1,6 +1,80 @@
 {
-"updated": "2026-12-08T01:08:06+00:00",
+"updated": "2026-12-08T22:56:28+00:00",
 "jobs": [
+{
+"id": "computationalscientistiibiologyofadversityproject|broadinstitu|boston",
+"title": "Computational Scientist II, Biology of Adversity Project",
+"company": "Broad Institute",
+"location": "Cambridge, Middlesex County, Massachusetts",
+"metro": "Boston",
+"url": "https://www.adzuna.com/details/5994741139?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-08",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "연구소·대학",
+"company_key": "Broad Institute"
+},
+{
+"id": "bioinformaticsscientificleadforsra|computercraf|washingtondc",
+"title": "Bioinformatics Scientific Lead for SRA",
+"company": "Computercraft Corporation",
+"location": "Bethesda, Montgomery County, Maryland",
+"metro": "Washington DC",
+"url": "https://www.adzuna.com/details/5994903667?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-08",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "informaticistbioinformaticsaimlessexmanagement|emmes|washingtondc",
+"title": "Informaticist — Bioinformatics (AI/ML) - Essex Management",
+"company": "EMMES",
+"location": "Rockville, Montgomery County, Maryland",
+"metro": "Washington DC",
+"url": "https://www.adzuna.com/details/5994450967?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-08",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "environmentalprogrammanagerinterdisciplinary|nationalscie|washingtondc",
+"title": "Environmental Program Manager (Interdisciplinary)",
+"company": "National Science Foundation",
+"location": "Alexandria, Virginia",
+"metro": "Washington DC",
+"url": "https://www.usajobs.gov:443/job/895800000",
+"posted": "2026-12-08",
+"sources": [
+"USAJOBS"
+],
+"flags": [
+"🇺🇸 연방정부"
+],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
 {
 "id": "leadaitargetdiscovery|astrazeneca|boston",
 "title": "Lead, AI Target Discovery",
@@ -29,6 +103,276 @@
 "posted": "2026-12-07",
 "sources": [
 "Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "associatedirectorofbioinformaticsoncologyalgorithms|natera|sandiego",
+"title": "Associate Director of Bioinformatics (Oncology Algorithms)",
+"company": "Natera",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/associate-director-of-bioinformatics-oncology-algorithms--san-diego--e202178eb14075470e24c1616a0f34900",
+"posted": "2026-12-07",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "headaidrugdiscoverydesign|astrazeneca|boston",
+"title": "Head, AI Drug Discovery & Design",
+"company": "AstraZeneca",
+"location": "Boston, Suffolk County, Massachusetts",
+"metro": "Boston",
+"url": "https://www.adzuna.com/details/5992918863?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-07",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "바이오텍·제약",
+"company_key": "AstraZeneca"
+},
+{
+"id": "bioinformaticsdatascientistgenomicspatientmodels|bristolmyers|sandiego",
+"title": "Bioinformatics Data Scientist, Genomics & Patient Models",
+"company": "Bristol Myers Squibb",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/bioinformatics-data-scientist-genomics-patient-models--san-diego--e33a33873d2eb9a7adcb541d56752deca",
+"posted": "2026-12-05",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "바이오텍·제약",
+"company_key": "Bristol Myers Squibb"
+},
+{
+"id": "bioinformaticsdatascientistgenomics|bristolmyers|sandiego",
+"title": "Bioinformatics Data Scientist, Genomics",
+"company": "Bristol Myers Squibb",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://us.trabajo.org/job-2283-a9dc109f4d0fadfc51f364b6a6ddfd90",
+"posted": "2026-12-05",
+"sources": [
+"JSearch/Trabajo.org"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "바이오텍·제약",
+"company_key": "Bristol Myers Squibb"
+},
+{
+"id": "principalscientistcomputationalbioinformaticianoligonucleotidetherapeutics|vivatidesthe|sandiego",
+"title": "(Principal) Scientist, Computational Bioinformatician, Oligonucleotide Therapeutics",
+"company": "Vivatides Therapeutics Inc.",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://bebee.com/us/jobs/principal-scientist-computational-bioinformatician-oligonucleotide-therapeutics-vivatides-therapeuti--fj-2503944420",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/BeBee"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "remotebioinformaticsscientistresearchprogrammerii|scrippsresea|sandiego",
+"title": "Remote Bioinformatics Scientist – Research Programmer II",
+"company": "Scripps Research",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/remote-bioinformatics-scientist-research-programmer-ii--san-diego--e1269a0b15f382db93c56ebffa68a6344",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "연구소·대학",
+"company_key": "Scripps Research"
+},
+{
+"id": "postdocmultiomiccancerbioinformaticsflexiblehours|danafarberca|boston",
+"title": "Postdoc: Multi-Omic Cancer Bioinformatics (Flexible Hours)",
+"company": "Dana-Farber Cancer Institute",
+"location": "Boston, MA",
+"metro": "Boston",
+"url": "https://www.recruit.net/job/postdoc-multi-omic-cancer-bioinformatics-jobs/DDEF2F163AE7A424",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/Recruit.net"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "연구소·대학",
+"company_key": "Dana-Farber Cancer Institute"
+},
+{
+"id": "seniorcomputationalbiologistmicrobiomegenomics|ucsandiego|sandiego",
+"title": "Senior Computational Biologist, Microbiome & Genomics",
+"company": "UC San Diego",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/senior-computational-biologist-microbiome-genomics--san-diego--e841f751749a9839d6f3b0bc0de97f601",
+"posted": "2026-12-03",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "연구소·대학",
+"company_key": "UC San Diego"
+},
+{
+"id": "bioinformaticianigenomicatpartnersbostonmassachusetts|partnersheal|boston",
+"title": "Bioinformatician I - Genomic at Partner's Boston, Massachusetts",
+"company": "Partners HealthCare",
+"location": "Boston, MA  (+1 other)",
+"metro": "Boston",
+"url": "https://www.talent.com/view?id=648997781984646843",
+"posted": "2026-12-03",
+"sources": [
+"JSearch/Talent.com"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "bioinformaticsresearchassociatengsdatapipelines|seqmatic|sfbayarea",
+"title": "Bioinformatics Research Associate – NGS Data & Pipelines",
+"company": "SeqMatic LLC.",
+"location": "Fremont, CA",
+"metro": "SF Bay Area",
+"url": "https://www.jobleads.com/us/job/bioinformatics-research-associate-ngs-data-pipelines--fremont--e4b2f0dde7d2be7dc6b7fbdfb0357e05c",
+"posted": "2026-12-02",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorbioinformaticsscientistdatapipelinesml|massgeneralb|boston",
+"title": "Senior Bioinformatics Scientist — Data Pipelines & ML",
+"company": "Mass General Brigham (Enterprise Services)",
+"location": "Boston, MA",
+"metro": "Boston",
+"url": "https://www.jobleads.com/us/job/senior-bioinformatics-scientist-data-pipelines-ml--boston--e92258bb8cba97c53a7c729a0796131a7",
+"posted": "2026-12-02",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "bioinformaticsprogrammer|ucsandiego|sandiego",
+"title": "Bioinformatics Programmer",
+"company": "UC San Diego",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.indeed.com/viewjob?jk=9fd9cab31fce3a82",
+"posted": "2026-12-01",
+"sources": [
+"JSearch/Indeed"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "연구소·대학",
+"company_key": "UC San Diego"
+},
+{
+"id": "seniorbioinformaticsengineerglobalpathogensurveillance|scrippsresea|sandiego",
+"title": "Senior Bioinformatics Engineer, Global Pathogen Surveillance",
+"company": "Scripps Research",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/senior-bioinformatics-engineer-global-pathogen-surveillance--san-diego--effb1e2a7b21d26b8f208c9fd28b8af73",
+"posted": "2026-12-01",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "연구소·대학",
+"company_key": "Scripps Research"
+},
+{
+"id": "seniorbioinformaticsleadgenomicsmlpipelines|0100massgene|boston",
+"title": "Senior Bioinformatics Lead - Genomics & ML Pipelines",
+"company": "0100 Mass General Brigham Incorporated",
+"location": "Boston, MA",
+"metro": "Boston",
+"url": "https://www.jobleads.com/us/job/senior-bioinformatics-lead-genomics-ml-pipelines--boston--ed0a9aea58239c3e1b6509e4174505949",
+"posted": "2026-12-01",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "leadbioinformaticsscientistclinicalgenomicsml|massgeneralb|boston",
+"title": "Lead Bioinformatics Scientist — Clinical Genomics & ML",
+"company": "Mass General Brigham",
+"location": "Boston, MA",
+"metro": "Boston",
+"url": "https://www.jobleads.com/us/job/lead-bioinformatics-scientist-clinical-genomics-ml--boston--ee94ca350e928c1fe3d85d461a660177f",
+"posted": "2026-12-01",
+"sources": [
+"JSearch/JobLeads"
 ],
 "flags": [],
 "remote": false,
@@ -100,7 +444,8 @@
 "url": "https://www.adzuna.com/details/5992071633?utm_medium=api&utm_source=d677d981",
 "posted": "2026-12-06",
 "sources": [
-"Adzuna"
+"Adzuna",
+"JSearch/Workday"
 ],
 "flags": [],
 "remote": false,
@@ -298,7 +643,8 @@
 "url": "https://www.adzuna.com/details/5989076214?utm_medium=api&utm_source=d677d981",
 "posted": "2026-12-04",
 "sources": [
-"Adzuna"
+"Adzuna",
+"JSearch/Indeed"
 ],
 "flags": [],
 "remote": false,
@@ -596,7 +942,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-04",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -976,7 +1322,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-08",
 "group": "연구소·대학",
 "company_key": "Broad Institute"
 },
@@ -1378,7 +1724,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-04",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -1535,12 +1881,13 @@
 "url": "https://www.learn4good.com/jobs/cambridge/massachusetts/science/5651156507/e/",
 "posted": "2026-11-19",
 "sources": [
+"JSearch/JobLeads",
 "JSearch/Learn4Good"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-11-25",
+"last_seen": "2026-12-08",
 "group": "바이오텍·제약",
 "company_key": "Moderna"
 },
@@ -1595,7 +1942,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-05",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -3072,7 +3419,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-13",
-"last_seen": "2026-11-13",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -5709,12 +6056,13 @@
 "url": "https://www.jobilize.com/job/us-ma-cambridge-senior-scientist-bioinformatics-computational-biology",
 "posted": "2026-10-29",
 "sources": [
+"JSearch/Experteer",
 "JSearch/Jobilize"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-01",
-"last_seen": "2026-11-01",
+"last_seen": "2026-12-08",
 "group": "바이오텍·제약",
 "company_key": "AstraZeneca"
 },
