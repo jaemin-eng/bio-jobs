@@ -1,32 +1,30 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-12 04:54
+# 새 RF/Antenna/EMC 공고 — 2026-12-13 03:39
 
-총 **9건**
+총 **12건**
 
-## Boston (2)
+## Boston (5)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-11 | [Associate Scientist, Protein Science (Contract)](https://www.adzuna.com/details/6000552639?utm_medium=api&utm_source=d677d981) | PharmaEssentia U.S.A. | Bedford, Middlesex County, Massachusetts | Adzuna |  |
-| 2026-12-11 | [Associate Data Scientist II- Bioinformatics](https://www.adzuna.com/details/6000415251?utm_medium=api&utm_source=d677d981) | AbbVie | Cambridge, Middlesex County, Massachusetts | Adzuna |  |
+| 2026-12-12 | [AI for Biology Fellowship Program](https://www.adzuna.com/details/6000894958?utm_medium=api&utm_source=d677d981) | Basecamp Research | Boston, Suffolk County, Massachusetts | Adzuna |  |
+| 2026-12-11 | [FL111 / Cambridge, MA FL111: Senior Scientist I/II, Computational Chemistry](https://www.jobleads.com/us/job/fl111-cambridge-ma-fl111-senior-scientist-i-ii-computational-chemistry--cambridge--eeb67cbc241732f1dd42388a0a10a9bad) | Flagship Pioneering, Inc. | Cambridge, MA | JSearch/JobLeads |  |
+| 2026-12-10 | [Computational Chemist – Drug Discovery & Modeling](https://www.jobleads.com/us/job/computational-chemist-drug-discovery-modeling--boston--e78268931cdf76c7c3fb0cc57d33c6d2e) | Schrodinger | Boston, MA | JSearch/JobLeads |  |
+| 2026-12-09 | [Computational Chemist & AI Reasoning Specialist](https://www.learn4good.com/jobs/cambridge/massachusetts/science/5717706895/e/) | Energy Jobline ZR | Cambridge, MA | JSearch/Learn4Good |  |
+| 2026-12-07 | [Applications Scientist — Computational Drug Discovery](https://www.jobleads.com/us/job/applications-scientist-computational-drug-discovery--cambridge--eff1587ba950f1dc261da90b9c39b6805) | Schrodinger | Cambridge, MA | JSearch/JobLeads |  |
 
 ## SF Bay Area (3)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-11 | [Computational Biology Postdoctoral Fellow (Fungal and Algal Program)](https://www.adzuna.com/details/5999323307?utm_medium=api&utm_source=d677d981) | Lawrence Berkeley National Laboratory | Berkeley, Alameda County, California | Adzuna |  |
-| 2026-12-11 | [AI Biologist - Virology](https://www.adzuna.com/details/5999014843?utm_medium=api&utm_source=d677d981) | LatchBio | San Francisco, California | Adzuna |  |
-| 2026-12-11 | [Applied Scientist, Life Sciences - Protein Design](https://www.adzuna.com/details/5999257198?utm_medium=api&utm_source=d677d981) | OpenAI | San Francisco, California | Adzuna |  |
+| 2026-12-12 | [AI-Driven Computational Chemist, Molecular Discovery](https://www.jobleads.com/us/job/ai-driven-computational-chemist-molecular-discovery--san-francisco--e13fc0e0fb9162f83b59150aac02c75d4) | Covalent Recruiting | San Francisco, CA | JSearch/JobLeads |  |
+| 2026-12-12 | [Advisor - Molecular Dynamics](https://www.adzuna.com/land/ad/6001207004?se=klYYBqX28RGj6o5JssM-ew&utm_medium=api&utm_source=d677d981&v=2F4C8A99298FAC8D75D5DC609840186A5682BB65) | Eli Lilly | SoMa, San Francisco, California | Adzuna |  |
+| 2026-12-12 | [Advisor - Molecular Dynamics](https://www.adzuna.com/details/6001211899?utm_medium=api&utm_source=d677d981) | Eli Lilly | San Francisco, California | Adzuna |  |
 
-## San Diego (1)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-12-11 | [Discovery AI Team Lead: Next-Generation Drug Discovery](https://www.adzuna.com/details/5999021584?utm_medium=api&utm_source=d677d981) | Novartis Biomedical Research | San Diego, San Diego County, California | Adzuna |  |
-
-## Washington DC (3)
+## San Diego (4)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-11 | [Scientist - Drug Discovery (AI/ML)](https://www.adzuna.com/details/5999323629?utm_medium=api&utm_source=d677d981) | AstraZeneca | Gaithersburg, Montgomery County, Maryland | Adzuna |  |
-| 2026-12-11 | [Operations Research Analyst](https://www.usajobs.gov:443/job/896312400) | Personnel Readiness Management Agency | Alexandria, Virginia | USAJOBS | 🇺🇸 연방정부 |
-| 2026-12-11 | [Operations Research Analyst (Data Scientist)](https://www.usajobs.gov:443/job/896370600) | Personnel Readiness Management Agency | Alexandria, Virginia | USAJOBS | 🇺🇸 연방정부 |
+| 2026-12-10 | [AI Scientist - Molecular Machine Learning](https://us.experteer.com/career/view-jobs/ai-scientist-molecular-machine-learning-san-diego-ca-usa-60964312) | Marlabs | San Diego, CA | JSearch/Experteer |  |
+| 2026-12-10 | [Cheminformatics Data Scientist - AI Trainer](https://www.talent.com/view?id=649937915276170257) | DataAnnotation | Poway, CA  (+1 other) | JSearch/Talent.com |  |
+| 2026-12-08 | [Technical Marketing Engineer - Molecular Dynamics and Computational Chemistry](https://www.learn4good.com/jobs/san-diego/california/business/5715763788/e/) | NVIDIA Corporation | San Diego, CA | JSearch/Learn4Good |  |
+| 2026-12-07 | [Principal Scientist, AI-Driven Drug Design](https://us.trabajo.org/job-2283-55a27aa52148e2116597b435371d62d2) | Bristol Myers Squibb | San Diego, CA | JSearch/Trabajo.org |  |
