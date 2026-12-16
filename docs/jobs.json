@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T05:33:11+00:00",
+"updated": "2026-12-16T20:43:21+00:00",
 "jobs": [
 {
 "id": "pharmacomputationalchemist|cogentscient|sandiego",
@@ -3835,7 +3835,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-16",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -5821,7 +5821,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-07",
-"last_seen": "2026-11-21",
+"last_seen": "2026-12-16",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
