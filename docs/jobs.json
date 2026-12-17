@@ -1,6 +1,241 @@
 {
-"updated": "2026-12-16T20:43:21+00:00",
+"updated": "2026-12-17T17:37:23+00:00",
 "jobs": [
+{
+"id": "computationalbiologistcollinsgenomicslab|danafarberca|remote",
+"title": "Computational Biologist- Collins Genomics Lab",
+"company": "Dana-Farber Cancer Institute",
+"location": "Anywhere",
+"metro": "Remote",
+"url": "https://careers.dana-farber.org/job/2723/computational-biologist-collins-genomics-lab-research-laboratory-us-ma-boston-450-brookline-ave/",
+"posted": "2026-12-17",
+"sources": [
+"JSearch/Dana-Farber Careers - Dana-Farber Cancer Institute"
+],
+"flags": [],
+"remote": true,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "연구소·대학",
+"company_key": "Dana-Farber Cancer Institute"
+},
+{
+"id": "computationalbiologistswetlabbuildingresearchtasksforaitraining20011|terac|washingtondc",
+"title": "Computational Biologists Wet Lab : Building Research Tasks for AI Training 20011",
+"company": "Terac",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.jobilize.com/job/us-dc-washington-computational-biologists-wet-lab-building-research",
+"posted": "2026-12-17",
+"sources": [
+"JSearch/Jobilize"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "",
+"company_key": null
+},
+{
+"id": "bioinformaticssoftwaredeveloper|saic|washingtondc",
+"title": "Bioinformatics Software Developer",
+"company": "SAIC",
+"location": "Ashburn, Loudoun County, Virginia",
+"metro": "Washington DC",
+"url": "https://www.adzuna.com/details/6008061502?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-17",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "",
+"company_key": null
+},
+{
+"id": "genomicsdatascientistcomputationalbiologycoop|biocurie|boston",
+"title": "Genomics Data Scientist: Computational Biology (Co-op)",
+"company": "BioCurie, Inc.",
+"location": "Boston, MA",
+"metro": "Boston",
+"url": "https://www.jobleads.com/us/job/genomics-data-scientist-computational-biology-co-op--boston--e5ac428ca195dad1f99c3dd80fd1e342a",
+"posted": "2026-12-15",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorcomputationalgenomicsscientistaidiscovery|vertexpharma|sandiego",
+"title": "Senior Computational Genomics Scientist – AI Discovery",
+"company": "Vertex Pharmaceuticals",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/senior-computational-genomics-scientist-ai-discovery--san-diego--e9bd9fb16b85c3d55ae374eaab9ca4705",
+"posted": "2026-12-14",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "바이오텍·제약",
+"company_key": "Vertex Pharmaceuticals"
+},
+{
+"id": "postdoccomputationalbiologistinpediatriccancerresearch|danafarberca|boston",
+"title": "Postdoc: Computational Biologist in Pediatric Cancer Research",
+"company": "Dana-Farber Cancer Institute",
+"location": "Boston, MA",
+"metro": "Boston",
+"url": "https://www.jobleads.com/us/job/postdoc-computational-biologist-in-pediatric-cancer-research--boston--e03af0d05b7c6f833d0d2104583043b56",
+"posted": "2026-12-14",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "연구소·대학",
+"company_key": "Dana-Farber Cancer Institute"
+},
+{
+"id": "flexiblebioinformaticscomputationalbiologyeditor|cactuscommun|remote",
+"title": "Flexible Bioinformatics & Computational Biology Editor",
+"company": "Cactus Communications Pvt. Ltd.",
+"location": "Anywhere",
+"metro": "Remote",
+"url": "https://www.jobleads.com/us/job/flexible-bioinformatics-computational-biology-editor--san-diego--e6fb7236244d00e0a7ab1093dc35d88b1",
+"posted": "2026-12-12",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": true,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "",
+"company_key": null
+},
+{
+"id": "aibiologistvirology|latchbio|sandiego",
+"title": "AI Biologist - Virology",
+"company": "Latch Bio, Inc.",
+"location": "Chula Vista, CA",
+"metro": "San Diego",
+"url": "https://www.learn4good.com/jobs/chula-vista/california/research_and_development/5722738385/e/",
+"posted": "2026-12-12",
+"sources": [
+"JSearch/Learn4Good"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "",
+"company_key": null
+},
+{
+"id": "remotecomputationalbiologyairesearchspecialist|real|remote",
+"title": "Remote Computational Biology AI Research Specialist",
+"company": "Real",
+"location": "Anywhere",
+"metro": "Remote",
+"url": "https://www.jobleads.com/us/job/remote-computational-biology-ai-research-specialist--boston--e68ba98c173fb93d226e93dbb6d6d08dc",
+"posted": "2026-12-12",
+"sources": [
+"JSearch/JobLeads",
+"JSearch/Learn4Good"
+],
+"flags": [],
+"remote": true,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "",
+"company_key": null
+},
+{
+"id": "principalscientistcomputationalbiology|bristolmyers|boston",
+"title": "Principal Scientist, Computational Biology",
+"company": "Bristol Myers Squibb",
+"location": "Cambridge, MA",
+"metro": "Boston",
+"url": "https://bandana.com/jobs/7c3a7046-4266-408f-8945-92aae5cdf234",
+"posted": "2026-12-12",
+"sources": [
+"JSearch/Bandana.com"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "바이오텍·제약",
+"company_key": "Bristol Myers Squibb"
+},
+{
+"id": "remotecomputationalbiologyexpertforfrontierai|dataannotati|sandiego",
+"title": "Remote Computational Biology Expert for Frontier AI",
+"company": "DataAnnotation",
+"location": "El Cajon, CA",
+"metro": "San Diego",
+"url": "https://talents.vaia.com/companies/dataannotation/el-cajon/remote-computational-biology-expert-for-frontier-ai-279852764/",
+"posted": "2026-12-11",
+"sources": [
+"JSearch/Talents By Vaia"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "",
+"company_key": null
+},
+{
+"id": "bioinformaticsprogrammer142308|ucsandiego|sandiego",
+"title": "Bioinformatics Programmer - 142308",
+"company": "UC San Diego",
+"location": "La Jolla, CA",
+"metro": "San Diego",
+"url": "https://bandana.com/jobs/8ce9f4f4-6368-48d4-a148-86c018da0dd2",
+"posted": "2026-12-11",
+"sources": [
+"JSearch/Bandana.com"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "연구소·대학",
+"company_key": "UC San Diego"
+},
+{
+"id": "leadcomputationalbiologistsinglecellspatialomics|broadinstitu|boston",
+"title": "Lead Computational Biologist, Single-Cell & Spatial Omics",
+"company": "Broad Institute",
+"location": "Cambridge, MA",
+"metro": "Boston",
+"url": "https://www.jobleads.com/us/job/lead-computational-biologist-single-cell-spatial-omics--cambridge--ed8bf4d3d0bd63cc8cbe3435b22715539",
+"posted": "2026-12-10",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-17",
+"group": "연구소·대학",
+"company_key": "Broad Institute"
+},
 {
 "id": "pharmacomputationalchemist|cogentscient|sandiego",
 "title": "Pharma Computational Chemist",
@@ -33,7 +268,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-15",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -51,7 +286,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-15",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Nabla Bio"
 },
@@ -113,17 +348,18 @@
 "id": "seniorscientiststructuralbiology|genentech|sfbayarea",
 "title": "Senior Scientist, Structural Biology",
 "company": "Genentech",
-"location": "South San Francisco, San Mateo County, California",
+"location": "South San Francisco, California",
 "metro": "SF Bay Area",
-"url": "https://www.adzuna.com/land/ad/6002509005?se=jtfV1Gj38RGSCe0hnxOY1A&utm_medium=api&utm_source=d677d981&v=17D53ED17892E7ED68875E5DD4772C10042F64EA",
+"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-Scientist--Structural-Biology_202612-131503/apply",
 "posted": "2026-12-13",
 "sources": [
-"Adzuna"
+"Adzuna",
+"회사/phenom"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -177,7 +413,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "AstraZeneca"
 },
@@ -411,7 +647,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Lawrence Berkeley National Laboratory"
 },
@@ -466,7 +702,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Novartis Biomedical Research"
 },
@@ -540,7 +776,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -560,7 +796,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -579,7 +815,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -597,7 +833,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -634,7 +870,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Septerna"
 },
@@ -778,7 +1014,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -860,7 +1096,7 @@
 "id": "principlebiologiststructuralbiology|elililly|sandiego",
 "title": "principle Biologist, Structural Biology",
 "company": "Eli Lilly",
-"location": "San Diego, California",
+"location": "San Diego, California / Louisville, Colorado",
 "metro": "San Diego",
 "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/principle-Biologist--Structural-Biology_R-113305/apply",
 "posted": "2026-12-09",
@@ -870,7 +1106,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-10",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Eli Lilly"
 },
@@ -888,7 +1124,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Dana-Farber Cancer Institute"
 },
@@ -906,7 +1142,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -980,7 +1216,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -998,7 +1234,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "AstraZeneca"
 },
@@ -1016,7 +1252,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -1052,7 +1288,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "AstraZeneca"
 },
@@ -1304,7 +1540,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-06",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "UCSF"
 },
@@ -1340,7 +1576,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-06",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Illumina"
 },
@@ -1395,7 +1631,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-06",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -1503,7 +1739,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Takeda"
 },
@@ -1539,7 +1775,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Johns Hopkins University"
 },
@@ -1558,7 +1794,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "UCSF"
 },
@@ -1577,7 +1813,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Treeline Biosciences"
 },
@@ -1596,7 +1832,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -1832,7 +2068,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Sanofi"
 },
@@ -1869,7 +2105,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "United Therapeutics"
 },
@@ -1960,7 +2196,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -2395,7 +2631,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -2414,7 +2650,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -2524,7 +2760,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -2853,7 +3089,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Merck"
 },
@@ -2963,7 +3199,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -2982,7 +3218,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -3380,7 +3616,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Xaira Therapeutics"
 },
@@ -3544,7 +3780,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-18",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -3835,7 +4071,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -4090,7 +4326,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-14",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -4182,7 +4418,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -4383,7 +4619,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Neurocrine Biosciences"
 },
@@ -4967,7 +5203,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-12",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Dana-Farber Cancer Institute"
 },
@@ -5512,7 +5748,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-09",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -5531,7 +5767,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-09",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -5816,12 +6052,13 @@
 "posted": "2026-11-07",
 "sources": [
 "Adzuna",
+"JSearch/Roche Careers",
 "회사/phenom"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-07",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -5913,7 +6150,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-07",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -6167,7 +6404,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-05",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Merck"
 },
@@ -7315,7 +7552,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-31",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -8054,7 +8291,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Schrodinger"
 },
@@ -8165,7 +8402,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-25",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -8609,7 +8846,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-22",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -8740,7 +8977,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Generate Biomedicines"
 },
@@ -9294,7 +9531,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Octant Bio"
 },
@@ -9368,7 +9605,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-16",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Septerna"
 },
@@ -9483,24 +9720,6 @@
 "company_key": "Merck"
 },
 {
-"id": "bioinformaticsseniorscientistctdnasandiego|provenrecrui|sandiego",
-"title": "Bioinformatics, Senior Scientist, ctDNA (San Diego)",
-"company": "Proven Recruiting",
-"location": "San Diego, San Diego County, California",
-"metro": "San Diego",
-"url": "https://www.adzuna.com/land/ad/5927937908?se=UA_SibDI8RGnv4JedLxTEg&utm_medium=api&utm_source=d677d981&v=6A69F0BBA36335217B0E9430B069E927EDF27505",
-"posted": "2026-10-14",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-15",
-"last_seen": "2026-10-17",
-"group": "",
-"company_key": null
-},
-{
 "id": "researchassociateiiiproteinengineeringsandiego|valoratherap|sandiego",
 "title": "Research Associate I/II - Protein Engineering (San Diego)",
 "company": "Valora Therapeutics, Inc.",
@@ -9515,24 +9734,6 @@
 "remote": false,
 "first_seen": "2026-10-15",
 "last_seen": "2026-10-28",
-"group": "",
-"company_key": null
-},
-{
-"id": "computationalbiologistfullyremote|mercor|sfbayarea",
-"title": "Computational Biologist - Fully Remote",
-"company": "Mercor",
-"location": "San Francisco, California",
-"metro": "SF Bay Area",
-"url": "https://www.adzuna.com/details/5927464350?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-14",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-14",
-"last_seen": "2026-10-17",
 "group": "",
 "company_key": null
 },
@@ -9605,7 +9806,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-13",
-"last_seen": "2026-10-26",
+"last_seen": "2026-12-17",
 "group": "",
 "company_key": null
 },
@@ -9808,7 +10009,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-10",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Merck"
 },
@@ -10851,7 +11052,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-29",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -10965,7 +11166,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -10987,7 +11188,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -11136,7 +11337,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-22",
-"last_seen": "2026-11-21",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Moderna"
 },
@@ -11273,7 +11474,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Arc Institute"
 },
@@ -11292,7 +11493,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Octant Bio"
 },
@@ -11332,7 +11533,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Xaira Therapeutics"
 },
@@ -11783,7 +11984,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -11914,7 +12115,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Ginkgo Bioworks"
 },
@@ -12007,7 +12208,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -12025,7 +12226,7 @@
 "flags": [],
 "remote": true,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Iambic Therapeutics"
 },
@@ -12043,7 +12244,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-12",
+"last_seen": "2026-12-17",
 "group": "바이오텍·제약",
 "company_key": "Genentech"
 },
@@ -12061,7 +12262,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "AI·단백질설계",
 "company_key": "Genesis Therapeutics"
 },
@@ -12079,7 +12280,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -12097,7 +12298,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "group": "연구소·대학",
 "company_key": "Harvard University"
 }
