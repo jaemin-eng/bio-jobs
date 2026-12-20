@@ -1,39 +1,36 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-19 16:23
+# 새 RF/Antenna/EMC 공고 — 2026-12-20 16:40
 
-총 **16건**
+총 **18건**
 
-## Boston (6)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-12-19 | [Senior Scientist, Computational Biology](https://www.adzuna.com/details/6011099016?utm_medium=api&utm_source=d677d981) | SecureBio | Cambridge, Middlesex County, Massachusetts | Adzuna |  |
-| 2026-12-19 | [Postdoctoral Associate, Computational Biology - Xavier Lab](https://www.adzuna.com/details/6011076361?utm_medium=api&utm_source=d677d981) | Broad Institute | Cambridge, Middlesex County, Massachusetts | Adzuna |  |
-| 2026-12-18 | [Principal Scientist, Computational Biology-Oncology Translational Research](https://www.adzuna.com/details/6010414303?utm_medium=api&utm_source=d677d981) | Johnson and Johnson | Cambridge, Middlesex County, Massachusetts | Adzuna |  |
-| 2026-12-18 | [Sr. Scientist, Structural Biology](https://www.adzuna.com/details/6009217850?utm_medium=api&utm_source=d677d981) | Zealand Pharma | Cambridge, Middlesex County, Massachusetts | Adzuna |  |
-| 2026-12-15 | [Research Senior Scientist, Cheminformatics AI/ML at Takeda Pharmaceutical Boston, MA](https://endurance-flooring.com/career/job/research-senior-scientist-cheminformatics-ai-ml-at-takeda-pharmaceutical-boston-ma-QVk3YStNTDUwdTdQZnR3TFBMYkh4WHM2dEE9PQ==) | Takeda | Boston, MA | JSearch/Endurance Flooring |  |
-| 2026-12-13 | [Research Senior Scientist, Cheminformatics AI​/ML](https://www.learn4good.com/jobs/boston/massachusetts/info_technology/5728763496/e/) | BioSpace | Boston, MA | JSearch/Learn4Good |  |
-
-## SF Bay Area (6)
+## Boston (4)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-19 | [Postdoctoral Appointee - Machine Learning & Computational Biology, Hybrid](https://www.adzuna.com/land/ad/6011164546?se=5vUlysb78RGV-5U-CWbxGA&utm_medium=api&utm_source=d677d981&v=172EF7DF9989FEB34B4ABB0CBC96019D0202CED1) | Sandia National Laboratories | Altamont, Alameda County, California | Adzuna |  |
-| 2026-12-19 | [Scientist, AI/ML for Biologics Design](https://www.adzuna.com/details/6011104455?utm_medium=api&utm_source=d677d981) | Gilead Sciences | Foster City, San Mateo County, California | Adzuna |  |
-| 2026-12-19 | [Scientist II, Computational Chemistry](https://www.adzuna.com/details/6011278129?utm_medium=api&utm_source=d677d981) | Revolution Medicines | Redwood City, San Mateo County, California | Adzuna |  |
-| 2026-12-17 | [Machine Learning Scientist, Frontier Research, AI for Drug Discovery](https://www.indeed.com/viewjob?jk=a636554eacc5b05b) | Genentech | San Francisco, CA | JSearch/Indeed |  |
-| 2026-12-14 | [Head of Business Development - AI Enabled Drug Discovery](https://www.linkedin.com/jobs/view/head-of-business-development-ai-enabled-drug-discovery-at-editco-bio-4501997161) | EditCo Bio | Redwood City, CA | JSearch/LinkedIn |  |
-| 2026-12-10 | [Advisor - Molecular Dynamics](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Francisco-CA/Advisor---Molecular-Dynamics_R-116185/apply) | Eli Lilly | San Francisco, California | 회사/phenom |  |
+| 2026-12-20 | [Senior Research Associate, Computational Biology & Bioinformatics (Contract)](https://www.adzuna.com/details/6012232005?utm_medium=api&utm_source=d677d981) | Terrana Biosciences | Cambridge, Middlesex County, Massachusetts | Adzuna |  |
+| 2026-12-20 | [Senior Research Associate, Computational Biology & Bioinformatics (Contract)](https://www.adzuna.com/details/6012257006?utm_medium=api&utm_source=d677d981) | Flagship Pioneering | Cambridge, Middlesex County, Massachusetts | Adzuna |  |
+| 2026-11-23 | [Bioinformatics Software Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017041546) | Harvard University | Boston, MA | 회사/smartrecruiters |  |
+| 2026-08-25 | [Cheminformatics & Synthesis Prediction](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5220505007) | Ginkgo Bioworks | Boston, Massachusetts | 회사/greenhouse |  |
 
-## San Diego (3)
+## Remote (1)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-19 | [AI/ML for Biology Scientist](https://www.adzuna.com/details/6010836428?utm_medium=api&utm_source=d677d981) | Novartis Biomedical Research | San Diego, San Diego County, California | Adzuna |  |
-| 2026-12-19 | [Director/Senior Director, Head of Protein Sciences and Structural Biology](https://www.adzuna.com/details/6010734183?utm_medium=api&utm_source=d677d981) | Iambic Therapeutics | San Diego, San Diego County, California | Adzuna |  |
-| 2026-12-16 | [AI/ML for Biology Scientist (Diseases of Aging & Regenerative Medicine)](https://www.compbiojobs.com/jobs/10308/ai-ml-for-biology-scientist-diseases-of-aging-regenerative-medicine) | Novartis Biomedical Research | San Diego, CA | JSearch/CompBioJobs |  |
+| 2026-08-15 | [Research Scientist II/Senior, Computational Chemistry](https://jobs.ashbyhq.com/iambic-therapeutics/6236b729-9139-4971-8a31-3f5a9add1ed4) | Iambic Therapeutics | San Diego HQ / Remote - US | 회사/ashby |  |
 
-## Washington DC (1)
+## SF Bay Area (13)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-16 | [Director, Translational Computational Biology 20011](https://www.jobilize.com/job/us-dc-washington-director-translational-computational-biology-20011) | Recursion | Washington, DC | JSearch/Jobilize |  |
+| 2026-12-20 | [Research Scientist, Microfluidics and Protein Biophysics](https://www.adzuna.com/land/ad/6012343180?se=2rzSA5P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=d677d981&v=2AC4ECD0DAD6F38C5B411A8A3FF57A7F9D208351) | Stanford University | Stanford, Santa Clara County, California | Adzuna |  |
+| 2026-12-19 | [Sr Computational Scientist - Hybrid SSF](https://www.adzuna.com/details/6010997616?utm_medium=api&utm_source=d677d981) | Myriad Genetics | South San Francisco, San Mateo County, California | Adzuna |  |
+| 2026-12-19 | [Senior Bioinformatics Engineer, Oncology](https://www.adzuna.com/details/6011148136?utm_medium=api&utm_source=d677d981) | BillionToOne | Menlo Park, San Mateo County, California | Adzuna |  |
+| 2026-12-12 | [Senior/Principal Machine Learning Scientist, Perturbation Biology, AI Biology & Translation (AIBT)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-Principal-Machine-Learning-Scientist--Perturbation-Biology--AI-Biology---Translation--AIBT-_202606-114787/apply) | Genentech | South San Francisco, California | 회사/phenom |  |
+| 2026-12-07 | [Senior / Principal Machine Learning Scientist, Scientific Reasoning Models, AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior---Principal-Machine-Learning-Scientist--Scientific-Reasoning-Models_202602-103618/apply) | Genentech | South San Francisco, California / New York City, New York | 회사/phenom |  |
+| 2026-12-04 | [Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Software-Development-Engineer-Senior-Software-Development-Engineer--Agentic-Systems--AI-for-Drug-Discovery_202607-118950/apply) | Genentech | South San Francisco, California / New York City, New York | 회사/phenom |  |
+| 2026-11-20 | [Machine Learning (ML) Bioengineer](https://jobs.smartrecruiters.com/LLNL/3743990016986066) | Lawrence Livermore National Laboratory | Livermore, CA | 회사/smartrecruiters |  |
+| 2026-10-09 | [AI Scientist, Computational Protein Design](https://job-boards.greenhouse.io/xairatherapeutics/jobs/4957313007) | Xaira Therapeutics | South San Francisco, California | 회사/greenhouse |  |
+| 2026-10-07 | [AI Scientist/Senior, Clinical & Molecular Genomics Modeling, BRAID](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/AI-Scientist-Senior--Clinical---Molecular-Genomics-Modeling--BRAID_202604-110245/apply) | Genentech | South San Francisco, California | 회사/phenom |  |
+| 2026-09-01 | [Scientist, Cheminformatics](https://www.octant.bio/jobs?gh_jid=6131353004) | Octant Bio | Emeryville, California | 회사/greenhouse |  |
+| 2026-08-31 | [Postdoctoral Researcher, ML for Biology, Hsu Lab](https://job-boards.greenhouse.io/arcinstitute/jobs/5994696004) | Arc Institute | Palo Alto, CA | 회사/greenhouse |  |
+| 2026-08-18 | [Senior Machine Learning Scientist, Protein ML, AI for Drug Discovery (AIDD)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-Machine-Learning-Scientist--Protein-ML--AI-for-Drug-Discovery--AIDD-_202608-121326/apply) | Genentech | South San Francisco, California | 회사/phenom |  |
+| 2026-06-12 | [ML & Molecular Simulation Scientist](https://jobs.ashbyhq.com/genesis-molecular-ai/6e9c55b1-73b6-4881-8b7a-f7838626e17d) | Genesis Therapeutics | San Mateo, CA | 회사/ashby |  |
