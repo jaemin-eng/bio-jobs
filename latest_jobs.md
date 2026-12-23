@@ -1,21 +1,18 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-22 18:39
+# 새 RF/Antenna/EMC 공고 — 2026-12-23 18:33
 
-총 **3건**
+총 **5건**
 
-## Boston (1)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-12-21 | [Bioinformatics Analyst & Trainer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017570966) | Harvard University | Boston, MA | 회사/smartrecruiters |  |
-
-## SF Bay Area (1)
+## SF Bay Area (3)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-11-05 | [Senior/Principal AI Scientist, Foundational ML, AI for Biology & Translation (AIBT)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-Machine-Learning-Scientist--Foundational-ML--AI-for-Biology---Translation--AIBT-_202606-117077/apply) | Genentech | South San Francisco, California | 회사/phenom |  |
+| 2026-12-23 | [Principal Scientist, Bioinformatics](https://www.adzuna.com/land/ad/6018319712?se=6nqakv3-8RG9T98GgRMdPQ&utm_medium=api&utm_source=d677d981&v=48EEA6C21EC0C1E024FA7ADB163FE589408018C7) | Gilead Sciences | Belmont, San Mateo County, California | Adzuna |  |
+| 2026-12-23 | [Bioinformatician](https://www.adzuna.com/details/6018076233?utm_medium=api&utm_source=d677d981) | UCSF | San Francisco, California | Adzuna |  |
+| 2026-12-23 | [Principal Scientist, Bioinformatics](https://www.adzuna.com/details/6017876840?utm_medium=api&utm_source=d677d981) | Kite Pharma | Foster City, San Mateo County, California | Adzuna |  |
 
-## Washington DC (1)
+## Washington DC (2)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-21 | [Reactor Engineer (Simulation and Modeling)](https://www.usajobs.gov:443/job/897557700) | Nuclear Regulatory Commission | Rockville, Maryland | USAJOBS | 🇺🇸 연방정부 🔐 클리어런스 |
+| 2026-12-23 | [Bioinformatics Analyst](https://www.adzuna.com/details/6018248003?utm_medium=api&utm_source=d677d981) | Georgetown | Washington, Washington, D.C. | Adzuna |  |
+| 2026-12-23 | [Bioinformatics Research Assistant](https://www.adzuna.com/details/6018300913?utm_medium=api&utm_source=d677d981) | Georgetown | Washington, Washington, D.C. | Adzuna |  |
