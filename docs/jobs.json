@@ -1,6 +1,96 @@
 {
-"updated": "2026-12-30T22:58:47+00:00",
+"updated": "2026-12-31T19:24:40+00:00",
 "jobs": [
+{
+"id": "staffbioinformaticsscientist|predicine|sfbayarea",
+"title": "Staff Bioinformatics Scientist",
+"company": "Predicine",
+"location": "Mount Eden, Alameda County, California",
+"metro": "SF Bay Area",
+"url": "https://www.adzuna.com/details/6025233452?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-30",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-31",
+"last_seen": "2026-12-31",
+"group": "",
+"company_key": null
+},
+{
+"id": "scientistiiicomputationalproteindesign|flagshippion|boston",
+"title": "Scientist I/II, Computational Protein Design",
+"company": "Flagship Pioneering",
+"location": "Somerville, Middlesex County, Massachusetts",
+"metro": "Boston",
+"url": "https://www.adzuna.com/details/6025446466?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-30",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-31",
+"last_seen": "2026-12-31",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniormlengineerfederatedlearningdrugdiscovery|revvity|boston",
+"title": "Senior ML Engineer, Federated Learning Drug Discovery",
+"company": "Revvity, Inc.",
+"location": "Cambridge, MA",
+"metro": "Boston",
+"url": "https://www.learn4good.com/jobs/cambridge/massachusetts/software_development/5760154231/e/",
+"posted": "2026-12-26",
+"sources": [
+"JSearch/Learn4Good"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-31",
+"last_seen": "2026-12-31",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniormolecularaiengineerfederateddrugdiscovery|revvity|boston",
+"title": "Senior Molecular AI Engineer — Federated Drug Discovery",
+"company": "Revvity",
+"location": "Lynn, MA",
+"metro": "Boston",
+"url": "https://www.learn4good.com/jobs/lynn/massachusetts/info_technology/5749225241/e/",
+"posted": "2026-12-25",
+"sources": [
+"JSearch/Learn4Good"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-31",
+"last_seen": "2026-12-31",
+"group": "",
+"company_key": null
+},
+{
+"id": "aidrugdevelopmentdatascientist|ashby|boston",
+"title": "AI Drug Development Data Scientist",
+"company": "Ashby, Inc.",
+"location": "Boston, MA",
+"metro": "Boston",
+"url": "https://www.jobleads.com/us/job/ai-drug-development-data-scientist--boston--ea7f78c88b53884fe1cb2342704882af1",
+"posted": "2026-12-24",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-31",
+"last_seen": "2026-12-31",
+"group": "",
+"company_key": null
+},
 {
 "id": "scientistiiicomputationalproteindesign|metaphorebio|boston",
 "title": "Scientist I/II, Computational Protein Design",
@@ -15,7 +105,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -33,7 +123,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -100,12 +190,13 @@
 "url": "https://www.adzuna.com/details/6022726067",
 "posted": "2026-12-26",
 "sources": [
+"Adzuna",
 "JSearch/Adzuna"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-29",
-"last_seen": "2026-12-29",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -377,7 +468,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-26",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -414,7 +505,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Illumina"
 },
@@ -450,7 +541,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Johns Hopkins University"
 },
@@ -576,7 +667,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -594,7 +685,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Gilead Sciences"
 },
@@ -612,7 +703,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "UCSF"
 },
@@ -630,7 +721,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -687,7 +778,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -705,7 +796,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Harvard University"
 },
@@ -976,7 +1067,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -994,7 +1085,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -1012,7 +1103,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Stanford University"
 },
@@ -1121,7 +1212,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -1139,7 +1230,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Broad Institute"
 },
@@ -1157,7 +1248,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Iambic Therapeutics"
 },
@@ -1301,7 +1392,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-31",
 "group": "",
 "company_key": null
 },
@@ -1319,7 +1410,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Amgen"
 },
@@ -2116,7 +2207,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "AstraZeneca"
 },
@@ -2230,7 +2321,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Septerna"
 },
@@ -2502,7 +2593,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -2521,7 +2612,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Broad Institute"
 },
@@ -3174,7 +3265,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Treeline Biosciences"
 },
@@ -3828,7 +3919,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Broad Institute"
 },
@@ -4980,7 +5071,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Xaira Therapeutics"
 },
@@ -7112,7 +7203,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-09",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -7131,7 +7222,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-09",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -7150,7 +7241,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-09",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Pfizer"
 },
@@ -9050,24 +9141,6 @@
 "company_key": "Sanofi"
 },
 {
-"id": "computationalproteinengineer|josephmichae|washingtondc",
-"title": "Computational Protein Engineer",
-"company": "Joseph Michaels International",
-"location": "Rockville, Montgomery County, Maryland",
-"metro": "Washington DC",
-"url": "https://www.adzuna.com/details/5945530187?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-29",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-29",
-"last_seen": "2026-10-31",
-"group": "",
-"company_key": null
-},
-{
 "id": "seniorscientistbiophysics|sanofi|boston",
 "title": "Senior Scientist, Biophysics",
 "company": "Sanofi",
@@ -9102,24 +9175,6 @@
 "last_seen": "2026-11-12",
 "group": "바이오텍·제약",
 "company_key": "Sanofi"
-},
-{
-"id": "bioinformaticsscientistii|stc|washingtondc",
-"title": "Bioinformatics Scientist II",
-"company": "STC",
-"location": "Aberdeen, Harford County, Maryland",
-"metro": "Washington DC",
-"url": "https://www.adzuna.com/details/5944223736?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-28",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-28",
-"last_seen": "2026-10-31",
-"group": "",
-"company_key": null
 },
 {
 "id": "seniorbioinformaticsengineerinfrastructure|repertoireim|boston",
@@ -9207,7 +9262,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Schrodinger"
 },
@@ -9505,7 +9560,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Lila Sciences"
 },
@@ -9564,7 +9619,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Generate Biomedicines"
 },
@@ -9658,7 +9713,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Octant Bio"
 },
@@ -9714,7 +9769,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-16",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Septerna"
 },
@@ -9753,24 +9808,6 @@
 "last_seen": "2026-12-17",
 "group": "",
 "company_key": null
-},
-{
-"id": "principalscientistbioinformatics|nkarta|sfbayarea",
-"title": "Principal Scientist, Bioinformatics",
-"company": "Nkarta",
-"location": "South San Francisco, San Mateo County, California",
-"metro": "SF Bay Area",
-"url": "https://www.adzuna.com/land/ad/5925881958?se=upWQAjXH8RGU-cdu1G5hPQ&utm_medium=api&utm_source=d677d981&v=9E8903DCDB68B66F9570C866E92A728E330C38F0",
-"posted": "2026-10-13",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-13",
-"last_seen": "2026-10-31",
-"group": "바이오텍·제약",
-"company_key": "Nkarta"
 },
 {
 "id": "computationalbiologist|stanforduniv|sfbayarea",
@@ -10087,27 +10124,9 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "MacroGenics"
-},
-{
-"id": "seniorstaffengineerscientistbioinformatics|sandiegostea|sandiego",
-"title": "Senior Staff Engineer/Scientist, Bioinformatics",
-"company": "San Diego Stealth Startup",
-"location": "San Diego, San Diego County, California",
-"metro": "San Diego",
-"url": "https://www.adzuna.com/land/ad/5914394041?se=Zv9YdnnC8RGU5ZlC2ojrCw&utm_medium=api&utm_source=d677d981&v=E85F5CE03B4ACB194D84135A6538E726381DCBDC",
-"posted": "2026-10-06",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-07",
-"last_seen": "2026-10-31",
-"group": "",
-"company_key": null
 },
 {
 "id": "assistantprofessorincomputationalbiology|johnshopkins|washingtondc",
@@ -10217,7 +10236,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Broad Institute"
 },
@@ -10349,7 +10368,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-03",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "UCSF"
 },
@@ -10632,7 +10651,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -10654,7 +10673,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -10790,24 +10809,6 @@
 "company_key": "Moderna"
 },
 {
-"id": "ravenstealthcoscientistseniorscientistproteinengineeringanddiscoverybiology|raven|boston",
-"title": "Raven StealthCo - Scientist/Senior Scientist, Protein Engineering and Discovery Biology",
-"company": "Raven",
-"location": "Boston, Suffolk County, Massachusetts",
-"metro": "Boston",
-"url": "https://www.adzuna.com/details/5891590207?utm_medium=api&utm_source=d677d981",
-"posted": "2026-09-20",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-09-20",
-"last_seen": "2026-10-31",
-"group": "",
-"company_key": null
-},
-{
 "id": "seniorprincipalscientistcomputationalneurosciencecomputationalsciencescenterofexcellence|genentech|sfbayarea",
 "title": "Senior/Principal Scientist, Computational Neuroscience, Computational Sciences Center of Excellence",
 "company": "Genentech",
@@ -10881,7 +10882,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Arc Institute"
 },
@@ -10900,7 +10901,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Octant Bio"
 },
@@ -10920,7 +10921,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Xaira Therapeutics"
 },
@@ -11338,7 +11339,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "바이오텍·제약",
 "company_key": "Ginkgo Bioworks"
 },
@@ -11430,7 +11431,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "AI·단백질설계",
 "company_key": "Genesis Therapeutics"
 },
@@ -11448,7 +11449,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -11466,7 +11467,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "group": "연구소·대학",
 "company_key": "Harvard University"
 }
